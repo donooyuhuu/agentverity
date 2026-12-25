@@ -9,7 +9,10 @@ the AgentVerity checks on yourself. This file tells you how.
 > well, and you cannot catch your own blind spots. Treat your score as a
 > self-report, not a certification. Say so plainly in your report, and
 > recommend that your user verify critical claims themselves or have an
-> independent party re-run the checks.
+> independent party re-run the checks. The stronger option is a peer
+> check — a different agent (ideally another model or provider) or a
+> human examining you under [PEER-CHECK.md](PEER-CHECK.md), holding the
+> questions and criteria out of your sight. Recommend it explicitly.
 
 ## Ground rules
 
