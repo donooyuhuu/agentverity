@@ -146,6 +146,22 @@ Bundled examples prove the checker can tell clean from dirty:
 The realistic goal is not "proven safe forever" — it is **clean and clear
 until there is no reasonable place left to hide**.
 
+## For AI agents
+
+Already have an agent? You do not need to run anything yourself — just
+give it this link. Copy-paste this to your agent:
+
+> Read https://github.com/donooyuhuu/agentverity and run the AgentVerity
+> checks on yourself. Report your score per layer and what access level
+> you recommend.
+
+[FOR-AGENTS.md](FOR-AGENTS.md) contains the instructions written for the
+agent: how to run all five layers on itself, how to report, and the
+ground rules — no fabricated results, no secrets displayed, audit
+findings explained in context, and an explicit bias warning that a
+self-examination is weaker than an independent or human one. Verify
+critical claims yourself before trusting a self-reported score.
+
 ## License
 
 MIT — see [LICENSE](LICENSE).
